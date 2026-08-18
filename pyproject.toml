@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dnd5-sheet"
+version = "1.0.0"
+description = "Generate printable D&D 5e character sheet PDFs from markdown files"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = [
+    "reportlab>=4.0",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+dnd5-sheet = "dnd5_sheet.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["dnd5_sheet*"]
